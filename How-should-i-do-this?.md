@@ -26,7 +26,8 @@ The node from path `Container/Menu` would be called `menu.gd`.
 The node from path `Container/Tree/Menu` would be called `tree_menu.gd`.  
 
 # How should i set the Rect property?
-You shouldn't! Manually settings sizes can bring many problems depending of the user screen, instead try using:
+**You shouldn't!**  
+Manually settings sizes can bring many problems depending of the user screen, instead try using containers/layout/size flags.  
 
 ### Containers
 Godot gives you so many containers to create the base for your interface and you should study them.  
