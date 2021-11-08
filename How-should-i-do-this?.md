@@ -25,7 +25,7 @@ In cases that two nodes have the same name, you should use the parent name in th
 The node from path `Container/Menu` would be called `menu.gd`.  
 The node from path `Container/Tree/Menu` would be called `tree_menu.gd`.  
 
-# How should i set the Rect property?
+# How should i set the Control size?
 **You shouldn't!**  
 Manually settings sizes can bring many problems depending of the user screen, instead try using containers/layout/size flags.  
 
