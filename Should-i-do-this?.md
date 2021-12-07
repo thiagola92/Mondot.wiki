@@ -29,3 +29,6 @@ Variable types do make code much more noisy to read, so i prefer to use only whe
 * If is a function local variable, no.
   * Inside the function scope you can deduce the variable type from the expression or functions returns.
     * This is why your functions should be small. Would to be to hard to deduce type in big functions.
+
+# Should i access properties from others scene?
+No, use methods from the other scene root node.
